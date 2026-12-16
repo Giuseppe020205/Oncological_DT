@@ -1,0 +1,20 @@
+{
+    "@contenxt" :  [
+        "https://www.w3.org/2022/wot/td/v1.1",
+        { "om": "http://www.ontology-of-units-of-measure.org/resource/om-2/" }
+    ],
+    "@type":"tm:ThingModel",
+    "id":"spo2",
+    "title":"Oxygen Saturation",
+    "version":{"model": "1.0.0"},
+    "properties": {
+        "value": {
+            "description": " Blood oxygen saturation",
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "unit": "om:percent"
+        }
+    }
+
+}

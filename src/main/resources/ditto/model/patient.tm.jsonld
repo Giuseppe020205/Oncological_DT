@@ -1,0 +1,34 @@
+{
+  "@context": ["https://ww3.org/2022/wot/td/v1.1"],
+  "type": "tm:ThingModel",
+  "title":"Oncological Patient",
+  "description": "Digital twin of an oncological patient",
+  "version": {"model": "1.0.0"},
+  "links": [
+    {
+      "rel": "tm:submodel",
+      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/HeartRate.tm.jsonld",
+      "type": "application/tm+json",
+      "instanceName": "heartRate"
+    },
+    {
+      "rel": "tm:submodel",
+      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/Spo2.tm.jsonld",
+      "type": "application/tm+json",
+      "instanceName": "spo2"
+    },
+    {
+      "rel": "tm:submodel",
+      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/Temperature.tm.jsonld",
+      "type": "application/tm+json",
+      "instanceName": "temperature"
+    }
+  ],
+  "properties": {
+    "patientId": {
+      "title": "Patient ID",
+      "description": "Patient identification",
+      "type": "string"
+    }
+  }
+}
