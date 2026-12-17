@@ -11,8 +11,8 @@
     "value": {
       "description": "Body temperature",
       "type": "number",
-      "minimum": "20",
-      "maximum": "45",
+      "minimum": 20,
+      "maximum": 45,
       "unit": "om:degreeCelsius"
     }
   }
