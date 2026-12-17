@@ -10,8 +10,8 @@
     "value": {
       "description": "Heart Rate in beats per minute",
       "type": "number",
-      "minimum": "20",
-      "maximum": "250",
+      "minimum": 0,
+      "maximum": 250,
       "unit": "om:beatPerMinute"
     }
   }
