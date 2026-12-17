@@ -13,6 +13,7 @@
       "type": "number",
       "minimum": 0,
       "maximum": 250,
+      "default": 70,
       "unit": "om:beatPerMinute"
     }
   }

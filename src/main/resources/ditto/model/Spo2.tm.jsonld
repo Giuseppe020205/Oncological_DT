@@ -13,6 +13,7 @@
             "type": "number",
             "minimum": 0,
             "maximum": 100,
+            "default": 98,
             "unit": "om:percent"
         }
     }

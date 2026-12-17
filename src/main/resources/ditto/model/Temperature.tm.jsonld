@@ -13,6 +13,7 @@
       "type": "number",
       "minimum": 20,
       "maximum": 45,
+      "default": 36.5,
       "unit": "om:degreeCelsius"
     }
   }
