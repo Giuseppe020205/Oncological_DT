@@ -7,19 +7,19 @@
   "links": [
     {
       "rel": "tm:submodel",
-      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/HeartRate.tm.jsonld",
+      "href": "https://raw.githubusercontent.com/Giuseppe020205/WoTModels/main/oncology/HeartRate.tm.jsonld",
       "type": "application/tm+json",
       "instanceName": "heartRate"
     },
     {
       "rel": "tm:submodel",
-      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/Spo2.tm.jsonld",
+      "href": "https://raw.githubusercontent.com/Giuseppe020205/WoTModels/main/oncology/Spo2.tm.jsonld",
       "type": "application/tm+json",
       "instanceName": "spo2"
     },
     {
       "rel": "tm:submodel",
-      "href": "https://raw.githubusercontent.com/<utente>/WoTModels/main/oncology/Temperature.tm.jsonld",
+      "href": "https://raw.githubusercontent.com/Giuseppe020205/WoTModels/main/oncology/Temperature.tm.jsonld",
       "type": "application/tm+json",
       "instanceName": "temperature"
     }
