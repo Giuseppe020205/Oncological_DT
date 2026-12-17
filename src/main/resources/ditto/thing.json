@@ -1,4 +1,4 @@
 {
   "policyId": "org.progetto:policy-patient",
-  "definition": "https://raw.githubusercontent.com/Giuseppe020205/WoTModels/main/oncology/patient.tm.jsonld"
+  "definition": "https://raw.githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/patient.tm.jsonld"
 }
