@@ -1,0 +1,48 @@
+{
+  "@context": ["https://www.w3.org/2022/wot/td/v1.1",
+    { "om": "http://www.ontology-of-units-of-measure.org/resource/om-2/" }
+  ],
+  "@type": "tm:ThingModel",
+  "id": "hrv",
+  "title": "Heart rate variability",
+  "version": {"model": "1.0.0"},
+  "properties": {
+    "rmssd": {
+      "description": "RMSSD in milliseconds",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 500,
+      "default": 42,
+      "unit": "om:millisecond-Time"
+    },
+    "sdnn": {
+      "description": "SDNN in milliseconds",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 500,
+      "default": 50,
+      "unit": "om:millisecond-Time"
+    },
+    "pnn50": {
+      "description": "Percentage of successive RR differences above 50 ms",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 0,
+      "unit": "om:percent"
+    },
+    "windowSeconds": {
+      "description": "Length of the window used for the calculation, in seconds",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 86400,
+      "default": 300,
+      "unit": "om:second-Time"
+    },
+    "valid": {
+      "description": "True once a real computed value has been received",
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

@@ -11,17 +11,12 @@
       "type": "application/tm+json",
       "instanceName": "heartRate"
     },
+
     {
       "rel": "tm:submodel",
-      "href": "https://raw.githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/Spo2.tm.jsonld",
+      "href": "https//:githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/HeartRateVariability.tm.jsonld",
       "type": "application/tm+json",
-      "instanceName": "spo2"
-    },
-    {
-      "rel": "tm:submodel",
-      "href": "https://raw.githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/Temperature.tm.jsonld",
-      "type": "application/tm+json",
-      "instanceName": "temperature"
+      "instanceName": "Heart rate variability"
     }
   ],
   "properties": {
