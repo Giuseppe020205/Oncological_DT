@@ -11,12 +11,11 @@
       "type": "application/tm+json",
       "instanceName": "heartRate"
     },
-
     {
       "rel": "tm:submodel",
-      "href": "https//:githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/HeartRateVariability.tm.jsonld",
+      "href": "https://raw.githubusercontent.com/Giuseppe020205/Oncological_DT/refs/heads/master/src/main/resources/ditto/model/HeartRateVariability.tm.jsonld",
       "type": "application/tm+json",
-      "instanceName": "Heart rate variability"
+      "instanceName": "heartRateVariability"
     }
   ],
   "properties": {
